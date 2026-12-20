@@ -8,14 +8,15 @@ import {
 	Clock,
 	MapPin,
 	ChevronDown,
-    Image as ImageIcon,
-    FileText,
+	Image as ImageIcon,
+	FileText,
 } from "lucide-react";
 import { useState } from "react";
 import PhotoCarousel from "../components/PhotoCarousel";
 import somaImg from "../assets/team/soma-sahai-srivastava.jpeg";
 import heroImg from "../assets/hero/workshop-hero.jpeg";
 import eventRecapPhoto from "../assets/events/evening-of-impact-3.jpg";
+import posterThumb from "../assets/posters/cambodia-eeg-poster-thumb.jpg";
 
 export default function HomePage() {
 	const [newsletterEmail, setNewsletterEmail] = useState("");
@@ -81,6 +82,71 @@ export default function HomePage() {
 						size={24}
 						className="text-white/70 mx-auto mt-10 animate-bounce"
 					/>
+				</div>
+			</div>
+			{/* Impact in Cambodia */}
+			<div className="py-10 bg-white">
+				<div className="max-w-[1400px] mx-auto px-[5%] flex justify-center">
+					<div className="bg-white rounded-2xl border border-teal/30 shadow-xl hover:shadow-2xl overflow-hidden max-w-5xl w-full grid grid-cols-1 md:grid-cols-5 transition-all duration-300">
+						<a
+							href="/posters/cambodia-eeg-poster-aes-2026.pdf"
+							target="_blank"
+							rel="noopener noreferrer"
+							className="md:col-span-2 bg-[#E6F1FB] flex items-center justify-center p-5"
+						>
+							<img
+								src={posterThumb}
+								alt="Poster: Impact of a Single EEG Machine for a Children's Hospital in Phnom Penh"
+								className="w-full max-w-sm rounded-md shadow-md"
+							/>
+						</a>
+						<div className="md:col-span-3 p-6 sm:p-8 text-center md:text-left">
+							<p className="text-gold text-[11px] font-semibold tracking-[0.2em] uppercase mb-2">
+								Impact in Cambodia
+							</p>
+							<h2 className="font-heading text-navy text-xl md:text-2xl font-bold mb-5 leading-snug">
+								One EEG machine, and what it changed for children in Phnom Penh
+							</h2>
+							<div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
+								<div className="bg-[#ECFEFF] rounded-lg px-4 py-3">
+									<p className="text-teal text-2xl font-bold">300</p>
+									<p className="text-navy/70 text-xs">
+										EEGs performed in year one
+									</p>
+								</div>
+								<div className="bg-[#ECFEFF] rounded-lg px-4 py-3">
+									<p className="text-teal text-2xl font-bold">
+										6-8 mo to 1-2 mo
+									</p>
+									<p className="text-navy/70 text-xs">Wait time for an EEG</p>
+								</div>
+							</div>
+							<p className="text-gray-500 text-sm mb-5">
+								Presented at the American Epilepsy Society Annual Meeting,
+								Denver, 2026.
+							</p>
+							<div className="flex flex-col sm:flex-row gap-3 justify-center md:justify-start">
+								<a
+									href="/posters/cambodia-eeg-poster-aes-2026.pdf"
+									target="_blank"
+									rel="noopener noreferrer"
+									className="inline-flex items-center justify-center gap-2 bg-[#C8930A] text-white px-6 py-2.5
+                    rounded-full font-semibold no-underline text-sm hover:bg-[#b3830a] transition-colors duration-200"
+								>
+									View the poster
+									<FileText size={16} />
+								</a>
+								<Link
+									to="/donate"
+									className="inline-flex items-center justify-center gap-2 border-2 border-navy text-navy px-6 py-2
+                    rounded-full font-semibold no-underline text-sm hover:bg-navy hover:text-white transition-all duration-200"
+								>
+									Help fund a second EEG machine
+									<Heart size={16} />
+								</Link>
+							</div>
+						</div>
+					</div>
 				</div>
 			</div>
 

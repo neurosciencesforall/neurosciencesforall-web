@@ -13,7 +13,8 @@ export const publications = [
 		year: 2026,
 		citation:
 			"Lin T, Ramos-Platt L. The Impact of a Single EEG Machine for a Children's Hospital in Phnom Penh.",
-		venue: "American Epilepsy Society Annual Meeting, Denver, CO",
+            venue: "American Epilepsy Society Annual Meeting, Denver, CO",
+            poster: "/posters/cambodia-eeg-poster-aes-2026.pdf",
 	},
 	{
 		year: 2026,

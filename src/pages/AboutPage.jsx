@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Mail, Users, Lightbulb, X, ArrowDown } from "lucide-react";
+import { Mail, Users, Lightbulb, X, ArrowDown, ArrowRight } from "lucide-react";
 import { team } from "../data/team";
 import { publications } from "../data/publications";
 import aboutTeamImg from "../assets/about-team-cambodia.jpg";
@@ -506,6 +506,18 @@ export default function AboutPage() {
 												{pub.citation}
 											</p>
 											<p className="text-gray-400 text-sm">{pub.venue}</p>
+                                            {pub.poster && (
+												<a
+													href={pub.poster}
+													target="_blank"
+													rel="noopener noreferrer"
+													className="inline-flex items-center gap-1.5 mt-2 text-teal text-sm font-semibold
+                                       no-underline hover:text-navy transition-colors duration-200"
+												>
+													View poster (PDF)
+													<ArrowRight size={14} />
+												</a>
+											)}
 											{pub.highlight && (
 												<span
 													className="inline-block mt-2 bg-gold/10 text-[#8a6607] text-[11px]
